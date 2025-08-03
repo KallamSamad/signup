@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/kallam/repos/git_test/README.md" added="2025-07-21T13:58:19.516973Z" modified="2025-07-21T14:01:07.174579Z" visited="2025-07-21T13:58:19.516974Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/markdown"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-07-21T13:58:19.516975Z" count="1"/>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-21T14:01:07.174578Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/repos/git_test" added="2025-07-21T14:00:12.838996Z" modified="2025-07-21T14:00:56.110329Z" visited="2025-07-21T14:00:12.838997Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-21T14:00:56.110327Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/01-css-methods/README.md" added="2025-07-24T14:19:40.535831Z" modified="2025-07-24T14:22:59.129929Z" visited="2025-07-24T14:19:40.535831Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 6:112;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-07-24T14:22:59.129928Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/01-css-methods/desired-outcome.png" added="2025-07-24T14:22:00.958964Z" modified="2025-07-24T14:34:31.693438Z" visited="2025-07-24T14:22:00.958965Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="ristretto" exec="&apos;ristretto %u&apos;" modified="2025-07-24T14:33:03.227687Z" count="2"/>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:34:31.693437Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/01-css-methods" added="2025-07-24T14:22:52.141560Z" modified="2025-07-24T14:22:52.141563Z" visited="2025-07-24T14:22:52.141561Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:22:52.141562Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/01-css-methods/style.css" added="2025-07-24T14:23:27.423855Z" modified="2025-07-24T14:23:27.423859Z" visited="2025-07-24T14:23:27.423856Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/css"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:23:27.423857Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/01-css-methods/solution/solution.css" added="2025-07-24T14:33:56.441790Z" modified="2025-07-24T14:34:42.082294Z" visited="2025-07-24T14:33:56.441790Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/css"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:34:42.082292Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/01-css-methods/solution/solution.html" added="2025-07-24T14:34:48.465783Z" modified="2025-07-24T14:34:48.465786Z" visited="2025-07-24T14:34:48.465784Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/html"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:34:48.465785Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/02-class-id-selectors/style.css" added="2025-07-24T14:35:42.084529Z" modified="2025-07-24T14:35:42.084533Z" visited="2025-07-24T14:35:42.084530Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:35:42.084531Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/02-class-id-selectors" added="2025-07-24T14:36:10.535951Z" modified="2025-07-24T14:36:10.535954Z" visited="2025-07-24T14:36:10.535952Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:36:10.535953Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/03-grouping-selectors" added="2025-07-24T14:51:24.541838Z" modified="2025-07-24T14:51:24.541843Z" visited="2025-07-24T14:51:24.541840Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T14:51:24.541841Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/04-chaining-selectors/style.css" added="2025-07-24T15:23:51.267388Z" modified="2025-07-24T15:23:51.267391Z" visited="2025-07-24T15:23:51.267388Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/css"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T15:23:51.267390Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/04-chaining-selectors" added="2025-07-24T15:24:12.521658Z" modified="2025-07-24T15:24:12.521661Z" visited="2025-07-24T15:24:12.521659Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T15:24:12.521659Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/04-chaining-selectors/desired-outcome.png" added="2025-07-24T15:31:25.302021Z" modified="2025-07-24T15:31:25.302025Z" visited="2025-07-24T15:31:25.302022Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T15:31:25.302023Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/04-chaining-selectors/solution/solution.css" added="2025-07-24T15:31:35.900066Z" modified="2025-07-24T15:31:35.900070Z" visited="2025-07-24T15:31:35.900067Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/css"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T15:31:35.900068Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/05-descendant-combinator/style.css" added="2025-07-24T15:32:02.790789Z" modified="2025-07-24T15:32:02.790793Z" visited="2025-07-24T15:32:02.790790Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T15:32:02.790791Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/intro-to-css/05-descendant-combinator" added="2025-07-24T15:32:21.017576Z" modified="2025-07-24T15:32:21.017580Z" visited="2025-07-24T15:32:21.017577Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-24T15:32:21.017578Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/cascade" added="2025-07-25T15:35:55.682141Z" modified="2025-07-25T15:35:55.682147Z" visited="2025-07-25T15:35:55.682143Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-25T15:35:55.682144Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/block-and-inline" added="2025-07-25T17:03:45.483186Z" modified="2025-07-25T17:13:52.588889Z" visited="2025-07-25T17:03:45.483187Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-25T17:13:52.588887Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/block-and-inline/02-margin-and-padding-2" added="2025-07-25T17:18:31.623271Z" modified="2025-07-25T18:04:20.531730Z" visited="2025-07-25T17:18:31.623272Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-25T18:04:20.531727Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/01-flex-center" added="2025-07-26T13:26:33.628714Z" modified="2025-07-26T13:26:33.628716Z" visited="2025-07-26T13:26:33.628715Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T13:26:33.628715Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/02-flex-header" added="2025-07-26T14:06:08.494752Z" modified="2025-07-26T14:06:08.494769Z" visited="2025-07-26T14:06:08.494767Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T14:06:08.494768Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/03-flex-header-2/style.css" added="2025-07-26T14:26:52.242873Z" modified="2025-07-26T14:27:34.219799Z" visited="2025-07-26T14:26:52.242874Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/css"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T14:27:34.219797Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/04-flex-information/images" added="2025-07-26T14:28:00.977445Z" modified="2025-07-26T14:28:00.977450Z" visited="2025-07-26T14:28:00.977446Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T14:28:00.977448Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/04-flex-information" added="2025-07-26T14:28:19.338143Z" modified="2025-07-26T14:28:19.338146Z" visited="2025-07-26T14:28:19.338144Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T14:28:19.338145Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/05-flex-modal" added="2025-07-26T15:24:41.672919Z" modified="2025-07-26T15:24:41.672924Z" visited="2025-07-26T15:24:41.672920Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T15:24:41.672921Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/06-flex-layout" added="2025-07-26T15:33:23.887344Z" modified="2025-07-26T15:33:23.887347Z" visited="2025-07-26T15:33:23.887345Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T15:33:23.887346Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/foundations/flex/07-flex-layout-2" added="2025-07-26T16:37:19.029690Z" modified="2025-07-26T16:37:19.029715Z" visited="2025-07-26T16:37:19.029691Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-26T16:37:19.029692Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/css-exercises/README.md" added="2025-07-30T11:27:23.564461Z" modified="2025-07-30T11:27:25.017607Z" visited="2025-07-30T11:27:23.564461Z">
+    <desc>Language: ; Encoding: UTF-8; Cursor: 0:0;</desc>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:groups>
+          <bookmark:group>Mousepad</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Mousepad" exec="&apos;mousepad %u&apos;" modified="2025-07-30T11:27:25.017605Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/flexproj" added="2025-07-30T12:05:45.973645Z" modified="2025-07-30T12:57:32.440501Z" visited="2025-07-30T12:05:45.973646Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-30T12:57:32.440499Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam" added="2025-07-30T12:23:53.240010Z" modified="2025-07-30T12:23:53.240014Z" visited="2025-07-30T12:23:53.240011Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-30T12:23:53.240012Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/flexproj/assets" added="2025-07-30T12:55:09.511256Z" modified="2025-07-30T12:57:13.729574Z" visited="2025-07-30T12:55:09.511256Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-07-30T12:57:13.729573Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/kallam/fizzbuzzJava" added="2025-08-03T13:46:33.994051Z" modified="2025-08-03T13:46:33.994055Z" visited="2025-08-03T13:46:33.994052Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="code" exec="&apos;code %u&apos;" modified="2025-08-03T13:46:33.994054Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

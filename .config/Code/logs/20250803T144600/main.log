@@ -1,0 +1,6 @@
+2025-08-03 14:46:01.279 [info] update#setState idle
+2025-08-03 14:46:31.250 [info] update#setState checking for updates
+2025-08-03 14:46:31.314 [info] update#setState idle
+2025-08-03 14:46:34.106 [info] Extension host with pid 3604 exited with code: 0, signal: unknown.
+2025-08-03 14:46:34.185 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 3615]: crashed with code 15 and reason 'killed'
+2025-08-03 14:59:05.622 [info] Extension host with pid 3984 exited with code: 0, signal: unknown.

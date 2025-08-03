@@ -1,0 +1,6 @@
+2025/07/26-15:04:32.014 2584 Reusing MANIFEST /home/kallam/.config/Code/User/workspaceStorage/9328ef04b3278a6b47e0a6a2e5e30774/ms-vscode.js-debug/.profile/Default/shared_proto_db/MANIFEST-000001
+2025/07/26-15:04:32.014 2584 Recovering log #3
+2025/07/26-15:04:32.018 2584 Reusing old log /home/kallam/.config/Code/User/workspaceStorage/9328ef04b3278a6b47e0a6a2e5e30774/ms-vscode.js-debug/.profile/Default/shared_proto_db/000003.log 
+2025/07/26-15:04:33.908 2584 Level-0 table #5: started
+2025/07/26-15:04:33.918 2584 Level-0 table #5: 113481 bytes OK
+2025/07/26-15:04:33.924 2584 Delete type=0 #3

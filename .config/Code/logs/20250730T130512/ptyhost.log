@@ -1,0 +1,2 @@
+2025-07-30 13:57:33.360 [info] Expanding terminal instance, old id b9ec39b5abfb21415cba9506cf015c2a-2 -> new id undefined
+2025-07-30 13:57:33.360 [warning] Couldn't get layout info, a terminal was probably disconnected Could not find pty 2 on pty host

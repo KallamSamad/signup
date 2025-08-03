@@ -1,0 +1,32 @@
+2025-07-30 12:25:07.093 [info] [main] Log level: Info
+2025-07-30 12:25:07.093 [info] [main] Validating found git in: "git"
+2025-07-30 12:25:07.286 [info] [main] Using git "2.50.1" from "git"
+2025-07-30 12:25:07.286 [info] [Model][doInitialScan] Initial repository scan started
+2025-07-30 12:25:07.413 [info] > git rev-parse --show-toplevel [43ms]
+2025-07-30 12:25:07.443 [info] > git rev-parse --git-dir --git-common-dir [9ms]
+2025-07-30 12:25:07.464 [info] [Model][openRepository] Opened repository (path): /home/kallam/css-exercises
+2025-07-30 12:25:07.464 [info] [Model][openRepository] Opened repository (real path): /home/kallam/css-exercises
+2025-07-30 12:25:07.759 [info] > git rev-parse --show-toplevel [70ms]
+2025-07-30 12:25:07.762 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-07-30 12:25:07.763 [info] > git config --get commit.template [96ms]
+2025-07-30 12:25:07.834 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [26ms]
+2025-07-30 12:25:07.854 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/kallam/css-exercises/.git/refs/remotes/origin/main'
+2025-07-30 12:25:07.872 [info] > git rev-parse refs/remotes/origin/main [19ms]
+2025-07-30 12:25:07.919 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2025-07-30 12:25:08.189 [info] > git status -z -uall [299ms]
+2025-07-30 12:25:08.285 [info] > git check-ignore -v -z --stdin [15ms]
+2025-07-30 12:25:08.285 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [37ms]
+2025-07-30 12:25:08.318 [info] > git config --get --local branch.main.vscode-merge-base [17ms]
+2025-07-30 12:25:08.347 [info] > git config --get commit.template [61ms]
+2025-07-30 12:25:08.357 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [12ms]
+2025-07-30 12:25:08.425 [info] > git merge-base refs/heads/main refs/remotes/origin/main [43ms]
+2025-07-30 12:25:08.465 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [46ms]
+2025-07-30 12:25:08.488 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/kallam/css-exercises/.git/refs/remotes/origin/main'
+2025-07-30 12:25:08.493 [info] > git diff --name-status -z --diff-filter=ADMR b22189bfa34497f0ab1814c67495841ec967c685...refs/remotes/origin/main [34ms]
+2025-07-30 12:25:08.503 [info] > git rev-parse refs/remotes/origin/main [15ms]
+2025-07-30 12:25:08.569 [info] > git status -z -uall [42ms]
+2025-07-30 12:25:08.590 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [27ms]
+2025-07-30 12:29:41.409 [info] > git show --textconv :foundations/flex/07-flex-layout-2/solution/solution.html [40ms]
+2025-07-30 12:29:41.421 [info] > git ls-files --stage -- foundations/flex/07-flex-layout-2/solution/solution.html [12ms]
+2025-07-30 12:29:41.444 [info] > git cat-file -s 93efd68b3e37b0c5a5527beb0c853d0f68e1d838 [9ms]
+2025-07-30 12:29:41.978 [info] > git blame --root --incremental b22189bfa34497f0ab1814c67495841ec967c685 -- foundations/flex/07-flex-layout-2/solution/solution.html [62ms]

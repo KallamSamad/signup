@@ -1,0 +1,13 @@
+2025-07-30 13:05:13.004 [info] update#setState idle
+2025-07-30 13:05:42.683 [info] update#setState checking for updates
+2025-07-30 13:05:42.731 [info] update#setState available for download
+2025-07-30 13:05:46.064 [info] Extension host with pid 3214 exited with code: 0, signal: unknown.
+2025-07-30 13:05:46.178 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 3183]: crashed with code 15 and reason 'killed'
+2025-07-30 13:23:53.591 [info] Extension host with pid 3395 exited with code: 0, signal: unknown.
+2025-07-30 13:24:17.554 [info] Extension host with pid 4346 exited with code: 0, signal: unknown.
+2025-07-30 13:24:17.631 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 4330]: crashed with code 15 and reason 'killed'
+2025-07-30 13:55:09.591 [info] Extension host with pid 4479 exited with code: 0, signal: unknown.
+2025-07-30 13:57:32.503 [info] Extension host with pid 6546 exited with code: 0, signal: unknown.
+2025-07-30 13:57:32.674 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 6530]: crashed with code 15 and reason 'killed'
+2025-07-30 14:06:30.030 [warning] No ptyHost heartbeat after 6 seconds
+2025-07-30 14:10:13.809 [warning] No ptyHost heartbeat after 6 seconds

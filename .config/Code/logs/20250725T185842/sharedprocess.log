@@ -1,0 +1,6 @@
+2025-07-25 19:02:44.911 [info] Getting Manifest... ritwickdey.liveserver
+2025-07-25 19:02:45.007 [info] Installing extension: ritwickdey.liveserver {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/kallam/.vscode/extensions/extensions.json","path":"/home/kallam/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.102.1","date":"2025-07-15T16:41:17.147Z"}}
+2025-07-25 19:02:48.122 [info] Extension signature verification result for ritwickdey.liveserver: Success. Internal Code: 0. Executed: true. Duration: 2060ms.
+2025-07-25 19:02:55.427 [info] Extracted extension to file:///home/kallam/.vscode/extensions/ritwickdey.liveserver-5.7.9: ritwickdey.liveserver
+2025-07-25 19:02:55.777 [info] Renamed to /home/kallam/.vscode/extensions/ritwickdey.liveserver-5.7.9
+2025-07-25 19:02:55.810 [info] Extension installed successfully: ritwickdey.liveserver vscode-userdata:/home/kallam/.vscode/extensions/extensions.json

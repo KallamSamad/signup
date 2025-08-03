@@ -1,0 +1,14 @@
+2025-07-25 18:58:44.100 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-25 18:58:44.111 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-25 18:58:44.111 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-25 18:58:45.730 [info] Started local extension host with pid 2827.
+2025-07-25 18:58:51.834 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-25 18:58:52.515 [info] [perf] Render performance baseline is 29ms
+2025-07-25 18:58:58.632 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-25 18:59:09.919 [error] [Extension Host] (node:2827) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-07-25 18:59:31.290 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-25 19:00:08.556 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-25 19:01:46.108 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-25 19:02:05.772 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-25 19:03:03.675 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop

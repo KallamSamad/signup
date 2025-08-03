@@ -1,0 +1,246 @@
+2025-07-26 14:26:12.753 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 14:26:12.765 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 14:26:12.765 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 14:26:14.125 [info] Started local extension host with pid 2823.
+2025-07-26 14:26:20.310 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 14:26:21.121 [info] [perf] Render performance baseline is 57ms
+2025-07-26 14:26:34.200 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 14:26:34.203 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 14:26:34.203 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 14:26:34.411 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-26 14:26:34.815 [info] Started local extension host with pid 3033.
+2025-07-26 14:26:37.151 [error] [Extension Host] (node:3033) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-07-26 14:26:37.260 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 14:26:38.774 [info] [perf] Render performance baseline is 19ms
+2025-07-26 14:27:41.684 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:28:22.774 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:28:51.403 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:29:11.395 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:29:47.671 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:34:53.278 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:35:32.970 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:36:29.569 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:37:05.674 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:37:24.100 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:37:47.825 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:39:09.992 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:39:41.811 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:40:49.890 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:41:36.009 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:41:53.651 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:42:39.661 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:44:23.599 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:44:41.176 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:44:57.069 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:45:23.566 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:45:57.089 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:46:24.192 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:47:06.677 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:47:21.029 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:47:47.284 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:48:01.286 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:49:32.828 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:50:03.213 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:50:39.615 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:53:34.856 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:53:59.073 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:54:24.538 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:55:07.507 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:56:17.467 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:56:37.941 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:57:02.144 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 14:58:12.929 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:04:31.359 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:06:09.606 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:06:09.607 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:06:09.607 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:06:09.855 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-26 15:06:10.110 [info] Started local extension host with pid 9723.
+2025-07-26 15:06:11.445 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 15:06:12.702 [info] [perf] Render performance baseline is 25ms
+2025-07-26 15:06:41.103 [error] [Extension Host] (node:9723) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-07-26 15:07:08.609 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:07:45.064 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:07:55.895 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:08:55.765 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:09:25.682 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:09:59.300 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:10:52.818 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:11:09.242 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:11:39.483 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:13:57.795 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:14:53.562 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:15:25.546 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:17:06.937 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:18:10.073 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:18:37.175 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:19:56.897 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:20:23.329 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:21:45.437 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:21:57.655 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:23:13.676 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:24:02.291 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:24:20.704 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:26:10.330 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:28:01.947 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:28:01.947 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:28:01.948 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:28:02.160 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-26 15:28:02.418 [info] Started local extension host with pid 14244.
+2025-07-26 15:28:03.681 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 15:28:04.983 [info] [perf] Render performance baseline is 16ms
+2025-07-26 15:28:20.256 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:28:20.256 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:28:20.256 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 15:28:20.508 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-26 15:28:20.846 [info] Started local extension host with pid 14376.
+2025-07-26 15:28:22.127 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 15:28:23.319 [info] [perf] Render performance baseline is 16ms
+2025-07-26 15:28:27.716 [error] [Extension Host] (node:14376) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-07-26 15:29:03.407 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:30:07.889 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:31:00.810 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:31:49.269 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:32:08.231 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:32:55.481 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:33:31.977 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:35:36.109 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:36:03.389 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:37:24.862 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:38:15.526 [error] [Extension Host] Error: Unexpected SIGPIPE
+	at process.<anonymous> (file:///usr/share/code/resources/app/out/bootstrap-fork.js:3:11865)
+	at process.emit (node:events:518:28)
+2025-07-26 15:38:17.467 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:38:38.480 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:39:16.891 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:40:03.989 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:41:30.012 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:43:11.532 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:46:18.011 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:46:32.205 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:47:10.213 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:47:23.655 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:48:49.613 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:49:09.304 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:50:05.067 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:50:55.615 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:51:21.270 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:52:16.956 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:52:27.273 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:53:50.637 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:55:02.972 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:55:22.329 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:57:28.462 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:58:10.262 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:58:29.048 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:59:14.742 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 15:59:56.469 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:00:10.412 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:00:56.520 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:01:30.746 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:02:00.081 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:03:19.801 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:04:00.671 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:04:23.029 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:05:22.173 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:06:12.745 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:11:10.596 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:11:45.786 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:12:25.022 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:12:52.914 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:13:21.178 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:14:10.589 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:16:06.908 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:17:34.213 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:18:06.866 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:18:39.276 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:19:47.748 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:22:36.536 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:23:28.588 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:24:07.732 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:24:21.045 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:24:41.811 [error] [File Watcher (node.js)] Failed to watch /home/kallam/css-exercises/foundations/flex/04-flex-information/.vscode/launch.json for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/kallam/css-exercises/foundations/flex/04-flex-information/.vscode/launch.json')
+2025-07-26 16:24:42.762 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 16:24:42.762 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 16:24:42.763 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 16:24:43.132 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-26 16:24:43.464 [info] Started local extension host with pid 25359.
+2025-07-26 16:24:44.801 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 16:24:46.012 [info] [perf] Render performance baseline is 17ms
+2025-07-26 16:24:54.155 [error] [Extension Host] (node:25359) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-07-26 16:25:35.920 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:26:56.058 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:27:18.098 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:29:11.612 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:30:11.431 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:31:31.306 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:32:14.185 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 16:33:26.064 [warning] [backup tracker] suspended, ignoring dirty change event file:///home/kallam/css-exercises/foundations/flex/05-flex-modal/style.css 
+2025-07-26 16:33:27.019 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 16:33:27.020 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 16:33:27.020 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 16:33:27.256 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-26 16:33:27.504 [info] Started local extension host with pid 26973.
+2025-07-26 16:33:28.969 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 16:33:30.139 [info] [perf] Render performance baseline is 14ms
+2025-07-26 16:33:32.656 [error] [Extension Host] (node:26973) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-07-26 17:00:09.796 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:01:19.168 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:02:21.456 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:03:53.693 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:04:42.750 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:05:15.196 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:06:22.161 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:07:33.017 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:08:08.448 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:09:45.735 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:10:25.719 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:10:45.026 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:11:11.544 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:12:14.688 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:14:17.771 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:17:01.350 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:17:30.089 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:19:50.568 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:20:05.664 [error] [Extension Host] Error: Unexpected SIGPIPE
+	at process.<anonymous> (file:///usr/share/code/resources/app/out/bootstrap-fork.js:3:11865)
+	at process.emit (node:events:518:28)
+2025-07-26 17:20:07.444 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:21:19.871 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:21:45.994 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:22:09.403 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:22:26.338 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:24:02.694 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:24:57.758 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:25:27.575 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:26:10.177 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:26:44.118 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:27:09.855 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:28:32.599 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:29:16.264 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:29:46.431 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:30:43.715 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:31:31.464 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:32:37.580 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:33:31.124 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:34:54.661 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:35:14.522 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:35:44.866 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:36:54.747 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:37:19.245 [error] [File Watcher (node.js)] Failed to watch /home/kallam/css-exercises/foundations/flex/06-flex-layout/.vscode/launch.json for changes using fs.watch() (Error: ENOENT: no such file or directory, watch '/home/kallam/css-exercises/foundations/flex/06-flex-layout/.vscode/launch.json')
+2025-07-26 17:37:19.910 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 17:37:19.910 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 17:37:19.910 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-07-26 17:37:20.156 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-07-26 17:37:20.522 [info] Started local extension host with pid 34099.
+2025-07-26 17:37:22.094 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-07-26 17:37:23.065 [info] [perf] Render performance baseline is 16ms
+2025-07-26 17:37:46.341 [error] [Extension Host] (node:34099) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-07-26 17:38:03.638 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop
+2025-07-26 17:40:07.347 [error] [Extension Host] grep: /usr/bin/X11: warning: recursive directory loop

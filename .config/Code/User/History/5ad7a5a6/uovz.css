@@ -1,0 +1,37 @@
+body {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+img {
+  gap: 52px;
+  width: 200px;
+  height: 100px;
+}
+
+.title {
+  gap: 32px;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+}
+
+/* do not edit this footer */
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eee;
+}
+ 
+.cont{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 52px;
+}

@@ -1,0 +1,95 @@
+2025-07-30 13:05:17.725 [info] Extension host with pid 3214 started
+2025-07-30 13:05:17.725 [info] Skipping acquiring lock for /home/kallam/.config/Code/User/workspaceStorage/e05cb9c0c79f62a9dfc9ec171bedaca5.
+2025-07-30 13:05:18.187 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-07-30 13:05:18.253 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 13:05:18.520 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-07-30 13:05:18.831 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-07-30 13:05:19.049 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-30 13:05:19.561 [info] Eager extensions activated
+2025-07-30 13:05:19.790 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:05:19.797 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:05:19.832 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:05:46.039 [info] Extension host terminating: renderer closed the MessagePort
+2025-07-30 13:05:46.063 [info] Extension host with pid 3214 exiting with code 0
+2025-07-30 13:05:48.031 [info] Extension host with pid 3395 started
+2025-07-30 13:05:48.031 [info] Skipping acquiring lock for /home/kallam/.config/Code/User/workspaceStorage/b9ec39b5abfb21415cba9506cf015c2a.
+2025-07-30 13:05:48.129 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-07-30 13:05:48.202 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 13:05:48.367 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-07-30 13:05:48.482 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2025-07-30 13:05:48.564 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-30 13:05:49.005 [info] Eager extensions activated
+2025-07-30 13:05:49.036 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:05:49.038 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:05:52.905 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-07-30 13:05:53.029 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:09:15.383 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'
+2025-07-30 13:09:15.391 [info] ExtensionService#_doActivateExtension ms-vscode.js-debug, startup: false, activationEvent: 'onDebugResolve:pwa-chrome'
+2025-07-30 13:17:05.804 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2025-07-30 13:23:53.527 [info] Extension host terminating: renderer closed the MessagePort
+2025-07-30 13:23:53.590 [info] Extension host with pid 3395 exiting with code 0
+2025-07-30 13:23:55.545 [info] Extension host with pid 4346 started
+2025-07-30 13:23:55.545 [info] Skipping acquiring lock for /home/kallam/.config/Code/User/workspaceStorage/0d81b95d60b2bd9b65360c717e7531ea.
+2025-07-30 13:23:55.580 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-07-30 13:23:55.664 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 13:23:55.817 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-07-30 13:23:55.863 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-30 13:23:56.007 [info] Eager extensions activated
+2025-07-30 13:23:56.034 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:23:56.039 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:23:58.590 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-07-30 13:23:58.743 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:24:00.520 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2025-07-30 13:24:02.513 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2025-07-30 13:24:17.516 [info] Extension host terminating: renderer closed the MessagePort
+2025-07-30 13:24:17.553 [info] Extension host with pid 4346 exiting with code 0
+2025-07-30 13:24:19.209 [info] Extension host with pid 4479 started
+2025-07-30 13:24:19.210 [info] Skipping acquiring lock for /home/kallam/.config/Code/User/workspaceStorage/b9ec39b5abfb21415cba9506cf015c2a.
+2025-07-30 13:24:19.393 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-07-30 13:24:19.544 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-07-30 13:24:19.658 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-07-30 13:24:19.773 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-30 13:24:20.039 [info] Eager extensions activated
+2025-07-30 13:24:20.043 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2025-07-30 13:24:20.080 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 13:24:20.134 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:24:20.142 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:24:20.195 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:24:20.594 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2025-07-30 13:29:46.028 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'
+2025-07-30 13:29:46.033 [info] ExtensionService#_doActivateExtension ms-vscode.js-debug, startup: false, activationEvent: 'onDebugResolve:pwa-chrome'
+2025-07-30 13:54:32.095 [info] ExtensionService#_doActivateExtension vscode.media-preview, startup: false, activationEvent: 'onCustomEditor:imagePreview.previewEditor'
+2025-07-30 13:55:09.550 [info] Extension host terminating: renderer closed the MessagePort
+2025-07-30 13:55:09.586 [info] Extension host with pid 4479 exiting with code 0
+2025-07-30 13:55:11.600 [info] Extension host with pid 6546 started
+2025-07-30 13:55:11.601 [info] Skipping acquiring lock for /home/kallam/.config/Code/User/workspaceStorage/8dfbba7b9e603c7cd48684376f90e94a.
+2025-07-30 13:55:11.720 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-07-30 13:55:11.747 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 13:55:11.894 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-07-30 13:55:11.929 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-07-30 13:55:12.002 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-30 13:55:12.330 [info] Eager extensions activated
+2025-07-30 13:55:12.336 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:55:12.341 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:55:12.369 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:57:32.484 [info] Extension host terminating: renderer closed the MessagePort
+2025-07-30 13:57:32.502 [info] Extension host with pid 6546 exiting with code 0
+2025-07-30 13:57:34.346 [info] Extension host with pid 6620 started
+2025-07-30 13:57:34.346 [info] Skipping acquiring lock for /home/kallam/.config/Code/User/workspaceStorage/b9ec39b5abfb21415cba9506cf015c2a.
+2025-07-30 13:57:34.496 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-07-30 13:57:34.626 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-07-30 13:57:34.767 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-07-30 13:57:34.818 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-07-30 13:57:35.072 [info] Eager extensions activated
+2025-07-30 13:57:35.089 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:57:35.093 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:57:35.113 [info] ExtensionService#_doActivateExtension ritwickdey.LiveServer, startup: false, activationEvent: 'onStartupFinished'
+2025-07-30 13:57:35.121 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-07-30 13:57:41.506 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2025-07-30 13:57:42.011 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2025-07-30 13:57:42.976 [info] ExtensionService#_doActivateExtension vscode.debug-server-ready, startup: false, activationEvent: 'onDebugResolve'
+2025-07-30 13:57:42.978 [info] ExtensionService#_doActivateExtension ms-vscode.js-debug, startup: false, activationEvent: 'onDebugResolve:pwa-chrome'
+2025-07-30 13:58:07.416 [info] ExtensionService#_doActivateExtension vscode.media-preview, startup: false, activationEvent: 'onCustomEditor:imagePreview.previewEditor'
+2025-07-30 15:32:11.126 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-30 15:32:11.157 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2025-07-30 15:32:11.275 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'

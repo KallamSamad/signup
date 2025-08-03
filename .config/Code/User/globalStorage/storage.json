@@ -1,0 +1,173 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "c418bc04fa344e6592a937afbd7e6a5a0bb31fdb30299b09f5ca7d54dfee3b10",
+    "telemetry.devDeviceId": "264121f1-e2c8-497c-ba51-19f7158e2734",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/kallam/fizzbuzzJava"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/kallam/repos/git_test": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/intro-to-css/01-css-methods": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/intro-to-css/02-class-id-selectors": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/intro-to-css/03-grouping-selectors": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/intro-to-css/04-chaining-selectors": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/intro-to-css/05-descendant-combinator": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/cascade": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/block-and-inline": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/block-and-inline/02-margin-and-padding-2": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/flex/01-flex-center": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/flex/02-flex-header": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/flex/04-flex-information/images": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/flex/04-flex-information": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/flex/05-flex-modal": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/flex/06-flex-layout": "__default__profile__",
+            "file:///home/kallam/css-exercises/foundations/flex/07-flex-layout-2": "__default__profile__",
+            "file:///home/kallam/flexproj": "__default__profile__",
+            "file:///home/kallam": "__default__profile__",
+            "file:///home/kallam/flexproj/assets": "__default__profile__",
+            "file:///home/kallam/fizzbuzzJava": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 50,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 170,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/kallam/fizzbuzzJava",
+            "backupPath": "/home/kallam/.config/Code/Backups/105a4079d7a9f96ac7d9c2f25fc1fdee",
+            "uiState": {
+                "mode": 1,
+                "x": 0,
+                "y": 25,
+                "width": 955,
+                "height": 895,
+                "zoomLevel": -2
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 170,
+            "workspaces": {
+                "56f6d99f3c3fc10507374bcb116e3b9f": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "e77c262d4c6ea5e483400fe43ed963ee": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "f598eb430bd2805009a06d10eb3d3ed3": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "4b8e9cea8de1f50a62e40f22fd374e57": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "6e45220b48f9a7f75fafb10211aa7f84": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "faf7af3c1825ad999729d17c33c6f6e2": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "e7abeabb9c28367d0d45d0a3e0d24c9c": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": true
+                },
+                "dd421eed69e576f8c8ca8269666f89ae": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "2b989c08107db18dab0c24778bad2fb2": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "9328ef04b3278a6b47e0a6a2e5e30774": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "88b4dba9c58009f4081b30f52214863e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "01c67bc5ef9ce07abb768666cd0c296c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "18f8cda67b28c09af3baf6721ccc0a0b": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "1b9a2b40e8f418972e5759022ee1eb6d": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "48d33b93c32efa6645b45e0b1ec3c207": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "e05cb9c0c79f62a9dfc9ec171bedaca5": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": true
+                },
+                "b9ec39b5abfb21415cba9506cf015c2a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "0d81b95d60b2bd9b65360c717e7531ea": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "8dfbba7b9e603c7cd48684376f90e94a": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "c14d6b5e5138ba91c163c2d9ff27f4d9": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    }
+}
